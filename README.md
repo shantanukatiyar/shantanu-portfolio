@@ -2,7 +2,7 @@
 
 A modern, responsive developer portfolio showcasing my projects, skills, certifications, and professional journey.
 
-🌐 Live Demo: https://your-vercel-link.vercel.app
+🌐 Live Demo: https://shantanu-portfolio-lime.vercel.app/
 
 ---
 
